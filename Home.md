@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<meta name="auntor" content="Rosmery Rosario">
+	<meta name="autor" content="Rosmery Rosario">
 	<title>Tarea 5 de Rosmery</title>
 	<meta charset='utf-8'>
     <link rel="stylesheet" href="estilo.css">
